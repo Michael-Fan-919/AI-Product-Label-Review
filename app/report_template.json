@@ -1,0 +1,21 @@
+{
+  "image_link": "",
+  "annotated_image": "",
+  "product": {
+    "name": "",
+    "category": ""
+  },
+  "summary": {
+    "typo_count": 0,
+    "compliance_total": 0,
+    "passed": 0,
+    "risks": 0,
+    "manual_review": 0,
+    "insufficient_evidence": 0,
+    "not_applicable": 0
+  },
+  "typo_findings": [],
+  "compliance_findings": [],
+  "review_queries": [],
+  "warnings": []
+}
