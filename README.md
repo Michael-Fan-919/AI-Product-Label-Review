@@ -1,5 +1,13 @@
 # AI Product Label Review
 
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-workflows-1C3C3C)](https://www.langchain.com/langgraph)
+[![RAG](https://img.shields.io/badge/RAG-regulatory%20review-5A3E85)](#技术栈)
+[![Embeddings](https://img.shields.io/badge/Embeddings-Qwen3--Embedding-0B7285)](#技术栈)
+[![PaddleOCR](https://img.shields.io/badge/OCR-PaddleOCR-0062B0)](https://github.com/PaddlePaddle/PaddleOCR)
+[![DeepSeek](https://img.shields.io/badge/LLM-DeepSeek-4B6BFB)](https://www.deepseek.com/)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [简体中文](README.md) · [English](README_EN.md)
 
 **用 OCR 定位中文商品标签上的错别字，用本地法规 RAG 查找审核依据，输出带原文引用的 JSON 报告和标注图。**
@@ -234,4 +242,4 @@ CLI 打印 [JSON 报告](app/report_template.json)，标注图写到输入图片
 
 ## 项目许可
 
-本仓库尚未指定许可证。
+本项目采用 [MIT License](LICENSE)。

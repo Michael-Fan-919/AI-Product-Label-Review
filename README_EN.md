@@ -1,5 +1,13 @@
 # AI Product Label Review
 
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-workflows-1C3C3C)](https://www.langchain.com/langgraph)
+[![RAG](https://img.shields.io/badge/RAG-regulatory%20review-5A3E85)](#tech-stack)
+[![Embeddings](https://img.shields.io/badge/Embeddings-Qwen3--Embedding-0B7285)](#tech-stack)
+[![PaddleOCR](https://img.shields.io/badge/OCR-PaddleOCR-0062B0)](https://github.com/PaddlePaddle/PaddleOCR)
+[![DeepSeek](https://img.shields.io/badge/LLM-DeepSeek-4B6BFB)](https://www.deepseek.com/)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [简体中文](README.md) · [English](README_EN.md)
 
 **Find typos on Chinese product labels, retrieve regulatory evidence with local RAG, and trace findings back to the label in a JSON report and an annotated image.**
@@ -234,4 +242,4 @@ Findings can pass (`PASS`), flag a potential issue (`RISK`), require human revie
 
 ## License
 
-No license has been specified for this repository.
+This project is licensed under the [MIT License](LICENSE).
